@@ -1,6 +1,7 @@
 import Confetti from "./confetti";
 
-const API_URL = "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_page=1";
+const API_URL =
+  "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_page=1";
 
 async function getTotalContents() {
   try {
@@ -25,7 +26,8 @@ export default async function Page() {
       </p>
       {total ? (
         <p>
-          Total de conteúdos publicados: <strong>{total.toLocaleString("pt-BR")}</strong>
+          Total de conteúdos publicados:{" "}
+          <strong>{total.toLocaleString("pt-BR")}</strong>
         </p>
       ) : (
         <p>Não foi possível carregar o total de conteúdos.</p>

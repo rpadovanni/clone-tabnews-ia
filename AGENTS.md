@@ -1,6 +1,6 @@
 # clone-tabnews-ia
 
-Projeto de estudos: clone do TabNews (https://www.tabnews.com.br/), feito com Next.js 16.2.12 (App Router) e React.
+Projeto de estudos: clone do TabNews (https://www.tabnews.com.br/), feito com Next.js 16.4.5 (App Router) e React.
 
 ## Estrutura
 
@@ -14,6 +14,9 @@ Projeto de estudos: clone do TabNews (https://www.tabnews.com.br/), feito com Ne
 - `npm run dev`: servidor de desenvolvimento em http://localhost:3000.
 - `npm run build`: build de produção.
 - `npm start`: serve o build de produção.
+- `npm run lint`: verifica o código com ESLint.
+- `npm run format`: formata os arquivos com Prettier.
+- `npm run format:check`: verifica a formatação sem alterar arquivos.
 
 ## Convenções
 
