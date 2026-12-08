@@ -4,7 +4,7 @@ const API_URL = "https://www.tabnews.com.br/api/v1/contents?strategy=new&per_pag
 
 async function getTotalContents() {
   try {
-    const response = await fetch(API_URL, { cache: "no-store" });
+    const response = await fetch(API_URL, { next: { revalidate: 60 } });
     return Number(response.headers.get("x-pagination-total-rows"));
   } catch {
     return null;
