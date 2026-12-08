@@ -18,6 +18,10 @@ Projeto de estudos: clone do TabNews (https://www.tabnews.com.br/), feito com Ne
 - `npm run format`: formata os arquivos com Prettier.
 - `npm run format:check`: verifica a formatação sem alterar arquivos.
 
+## Pre-commit
+
+O Husky roda o lint-staged antes de cada commit: ESLint (sem permitir avisos) e Prettier nos arquivos em stage, corrigindo o que for possível.
+
 ## Convenções
 
 - JavaScript, sem TypeScript.
