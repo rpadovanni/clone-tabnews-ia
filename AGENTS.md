@@ -14,6 +14,7 @@ Projeto de estudos: clone do TabNews (https://www.tabnews.com.br/), feito com Ne
 - `npm run dev`: servidor de desenvolvimento em http://localhost:3000.
 - `npm run build`: build de produção.
 - `npm start`: serve o build de produção.
+- `npm test`: faz o build, sobe o servidor na porta 3100, roda os testes do Vitest (`tests/`) e desliga o servidor.
 - `npm run lint`: verifica o código com ESLint.
 - `npm run format`: formata os arquivos com Prettier.
 - `npm run format:check`: verifica a formatação sem alterar arquivos.
