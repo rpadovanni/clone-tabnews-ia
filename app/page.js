@@ -18,7 +18,7 @@ export default async function Page() {
   return (
     <main style={{ maxWidth: 640, margin: "4rem auto", padding: "0 1rem" }}>
       <Confetti />
-      <h1>Em Construção</h1>
+      <h1>Página pronta</h1>
       <p>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos
