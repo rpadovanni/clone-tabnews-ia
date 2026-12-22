@@ -10,6 +10,7 @@ Projeto de estudos: clone do TabNews (https://www.tabnews.com.br/), feito com Ne
 - `app/api/`: rotas da API (ex.: `app/api/v1/status/route.js`).
 - `infra/`: acesso ao banco de dados.
 - `compose.yaml` e `.env.development`: Postgres local no Docker (`docker compose up -d`).
+- Banco: se `DATABASE_URL` existir (ex.: Neon no Preview da Vercel), ela é usada com SSL; senão, as credenciais `POSTGRES_*` (SSL só com `POSTGRES_SSL=true`).
 
 ## Comandos
 
