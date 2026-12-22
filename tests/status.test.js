@@ -16,9 +16,3 @@ describe("GET /api/v1/status", () => {
     expect(database.opened_connections).toBeGreaterThanOrEqual(1);
   });
 });
-
-describe("GET /api/v1/status sem asserção", () => {
-  test("chama a rota mas não verifica nada", async () => {
-    await fetch(`${BASE_URL}/api/v1/status`);
-  });
-});
