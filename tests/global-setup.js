@@ -1,7 +1,12 @@
 import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
 
 import { BASE_URL, PORT } from "./base-url.js";
 let server;
+
+if (existsSync(".env.development")) {
+  process.loadEnvFile(".env.development");
+}
 
 export async function setup() {
   server = spawn("npx", ["next", "start", "-p", String(PORT)], {
