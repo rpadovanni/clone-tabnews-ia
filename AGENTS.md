@@ -7,6 +7,9 @@ Projeto de estudos: clone do TabNews (https://www.tabnews.com.br/), feito com Ne
 - `app/`: rotas e layouts (App Router).
 - `app/layout.js`: root layout.
 - `app/page.js`: página inicial.
+- `app/api/`: rotas da API (ex.: `app/api/v1/status/route.js`).
+- `infra/`: acesso ao banco de dados.
+- `compose.yaml` e `.env.development`: Postgres local no Docker (`docker compose up -d`).
 
 ## Comandos
 
@@ -25,6 +28,7 @@ O Husky roda o lint-staged antes de cada commit: ESLint (sem permitir avisos) e 
 
 ## Convenções
 
+- Toda rota (página ou API) precisa de um teste E2E em `tests/` que acessa o servidor e o banco de verdade, sem mocks.
 - JavaScript, sem TypeScript.
 - Seguir as convenções do App Router do Next.js.
 - Manter o código simples, com o mínimo necessário.
